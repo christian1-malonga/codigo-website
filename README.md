@@ -1,12 +1,27 @@
+<div align="center">
+
 # Codigo
 
-> **International product engineering for ambitious teams.**
+**Marketing platform for an international product engineering studio: an editorial, fully responsive React application with a typed content layer.**
+
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Netlify](https://img.shields.io/badge/deploy-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://www.netlify.com/)
+[![License](https://img.shields.io/badge/license-MIT-0A66C2?style=flat-square)](LICENSE)
+
+[What is included](#what-is-included) · [Technology](#technology) · [Structure](#project-structure) · [Routes](#routes) · [Getting started](#getting-started) · [Deployment](#deployment)
+
+<img src="public/phone-mockup-transparent.png" alt="Codigo product preview" width="420">
+
+</div>
+
+---
 
 Codigo is a polished React frontend for an international product studio. It presents the studio’s capabilities, selected work, engagement models, delivery options, open roles, contact paths, and legal information through a responsive editorial interface.
 
 The project is built with **React 19**, **TypeScript**, **Vite**, and **Tailwind CSS 4**. The visual system is intentionally kept in a single global stylesheet so the experience remains consistent across desktop, tablet, and mobile layouts.
-
-![Codigo product preview](public/phone-mockup-transparent.png)
 
 ## What is included
 
@@ -149,3 +164,11 @@ The site uses a lightweight client-side router rather than a server framework. I
 ## Repository hygiene
 
 Generated folders such as `dist/` and installed dependencies should not be edited as source. Keep reusable code in the named directories above, keep content in the data registries, and use descriptive filenames so another developer can locate a feature without searching through an unrelated page file.
+
+## License
+
+Released under the [MIT License](LICENSE).
+
+## Author
+
+**Christian Malonga** — AI Engineer · [GitHub](https://github.com/christian1-malonga)
