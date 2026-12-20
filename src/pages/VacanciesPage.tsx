@@ -1,4 +1,5 @@
 import { FormEvent, useState } from 'react';
+import { sendFormByEmail } from '../lib/mailForm';
 import { vacancies } from '../data/siteContent';
 import { OrangeButton } from '../components/SiteShell';
 import { EditorialHero } from '../components/PageHeroes';
@@ -10,7 +11,7 @@ function VacancyCard({ role, index }: { role: typeof vacancies[number]; index: n
 }
 
 function OpenApplication() {
-  const submit = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); window.alert('Thanks — our team will review your portfolio.'); };
+  const submit = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); sendFormByEmail(event.currentTarget, 'General application'); };
   return <SectionWrap tone="orange" dark watermark="APPLY" className="open-application"><div className="open-application__intro"><div className="open-application__label">GENERAL APPLICATION</div><h2>General Application</h2><p>No matching role? Send your portfolio and tell us about your strengths — we are always interested in capable people. Our clients span many industries and technology stacks</p></div><form className="portfolio-form" onSubmit={submit}><Field label="01 — Name" placeholder="Jane Doe" required /><Field label="02 — Email address" placeholder="you@domain.com" type="email" required /><label className="contact-field"><span>03 — Your discipline</span><select defaultValue=""><option value="" disabled>Choose a discipline</option><option>Developer</option><option>Designer</option><option>QA</option><option>PM</option><option>Other</option></select></label><Field label="04 — Portfolio / GitHub" placeholder="https://" /><TextField label="05 — Preferred type of engagement" placeholder="A short note is enough" /><div className="portfolio-submit-wrap"><OrangeButton type="submit" className="portfolio-submit">Share your portfolio →</OrangeButton></div></form></SectionWrap>;
 }
 
